@@ -1,0 +1,8 @@
+name: grid_dispatch
+version: 1.0.0
+profile: grid_dispatch
+model-paths: ["models"]
+test-paths: ["quality"]
+models:
+  grid_dispatch:
+    +materialized: table

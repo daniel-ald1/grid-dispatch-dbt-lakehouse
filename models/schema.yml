@@ -1,0 +1,13 @@
+version: 2
+models:
+  - name: dispatch
+    description: Quarter-hour energy flows by zone with the applicable tariff.
+    columns:
+      - name: interval_start
+        data_tests: [not_null]
+      - name: zone
+        data_tests: [not_null]
+      - name: rate_per_mwh
+        data_tests: [not_null]
+  - name: zone_daily
+    description: Daily energy totals and weighted curtailment share by zone.

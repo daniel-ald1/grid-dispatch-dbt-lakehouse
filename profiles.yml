@@ -1,0 +1,7 @@
+grid_dispatch:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: data/grid.duckdb
+      threads: 2
