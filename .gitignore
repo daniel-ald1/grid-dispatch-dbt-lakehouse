@@ -1,0 +1,15 @@
+.env
+.env.*
+*.pem
+*.key
+*.db
+*.duckdb
+*.duckdb.wal
+.venv/
+.cache/
+__pycache__/
+.pytest_cache/
+target/
+logs/
+data/
+.user.yml

@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Local dependency and generated output directories"
+paths = ['''(^|[\\/])(\.venv|\.cache|\.git|target|logs|data|__pycache__|\.pytest_cache)([\\/]|$)''']
